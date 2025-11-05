@@ -153,14 +153,7 @@ function App() {
         </p>
 
         {/* CTA Button */}
-        <a 
-          href="https://www.instagram.com/anubhav_160?igsh=a3BvMXU2MGZpYTJv"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-block px-6 py-3 bg-black text-white font-normal rounded-full border border-gray-700 hover:border-gray-500 hover:shadow-2xl hover:shadow-purple-500/20 transition-all duration-300 transform hover:-translate-y-1 opacity-0 animate-fadeInDelay"
-        >
-          Download for Free
-        </a>
+        
       </div>
 
       {/* Gradient Fade at Bottom */}

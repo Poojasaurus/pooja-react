@@ -44,7 +44,7 @@ export default function CTABanner() {
 
             {/* CTA Button */}
             <a 
-              href="https://www.instagram.com/anubhav_160?igsh=a3BvMXU2MGZpYTJv"
+              
               target="_blank"
               rel="noopener noreferrer"
               className="inline-block px-8 py-4 bg-white text-black font-sans font-medium rounded-full hover:bg-gray-100 transition-all duration-300 hover:shadow-lg transform hover:-translate-y-1"

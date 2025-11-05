@@ -31,5 +31,17 @@
     "typescript": "^5.5.3",
     "typescript-eslint": "^8.3.0",
     "vite": "^5.4.2"
-  }
+  },
+  "description": "pooja-react",
+  "main": "eslint.config.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/amann0p/pooja-react.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/amann0p/pooja-react/issues"
+  },
+  "homepage": "https://github.com/amann0p/pooja-react#readme"
 }

@@ -17,18 +17,7 @@ export default function SecuritySection() {
               evolving threats and keeps your systems secure.
             </p>
 
-            <a 
-              href="https://www.instagram.com/anubhav_160?igsh=a3BvMXU2MGZpYTJv"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-block px-6 py-3 rounded-lg font-sans font-normal text-white border transition-all duration-300 hover:border-gray-400 hover:shadow-lg"
-              style={{ 
-                backgroundColor: '#1A1A1A',
-                borderColor: '#444444'
-              }}
-            >
-              Download for Free
-            </a>
+            
           </div>
 
           {/* Right Section: Security Visuals */}
